@@ -9,3 +9,6 @@ On the homepage of our website, users will be able to view the most recent films
 On the page of each movie or TV show, users will be able to view similar movies or TV shows. This page will also contain a summary of the film, people who worked on the show (actors, producers, writers, etc.), the IMDb rating, trailer, comments, and the top positive and negative reviews. If the user views a TV show, they will be able to see episode information such as the airing date. Users who have an account will be able to leave a comment and review as well as add the film to their watchlist. 
 
 On the homepage of our website, we can also find the user-specific information. If the user is a new user he can create a new account and if the user is a returning user, he can save his favorite movies to the watchlist. Also based on the user interests movies and TV Shows will be recommended on the users homepage as per genres/actors/directors/writers. Users can enroll or opt-out to email notifications for new/upcoming movies or TV shows.
+
+[Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2491387)
+[Production Software Link](https://main.d8jk9hp5txm1j.amplifyapp.com/)

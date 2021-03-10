@@ -10,5 +10,5 @@ On the page of each movie or TV show, users will be able to view similar movies 
 
 On the homepage of our website, we can also find the user-specific information. If the user is a new user he can create a new account and if the user is a returning user, he can save his favorite movies to the watchlist. Also based on the user interests movies and TV Shows will be recommended on the users homepage as per genres/actors/directors/writers. Users can enroll or opt-out to email notifications for new/upcoming movies or TV shows.
 
-[Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2491387)
+[Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2491387) \\
 [Production Software Link](https://main.d8jk9hp5txm1j.amplifyapp.com/)

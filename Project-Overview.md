@@ -1,3 +1,6 @@
+## Team-members
+Neel Katuri, Sankar Nagarajan, Tiffany Phan, Abhinivesh Palusa, Mohan Dwarampudi
+
 ## .net_flix Overview
 
 Our app will be a web application that users can use to find information on their favorite movies and tv shows. A user can look up a specific movie/tv show and then view all it’s information, including a summary of the movie/show, cast members, reviews, and trailers. They can even leave their own reviews if they want to.

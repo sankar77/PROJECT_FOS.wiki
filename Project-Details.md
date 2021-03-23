@@ -31,12 +31,14 @@ On the homepage of our website, we can also find the user-specific information. 
  **`Verify`**: Used for verifying if the webpage is rendered properly across different form factors(IPad, Phone, Laptop) <br>
 
 # Design Decisions:
-
+   
+ In this project, we are inclined towards making significant design decisions in the frontend. There is a consensus that users will leave the website if a page takes more than 3 seconds to load. So we are also focusing on a seamless user experience. This includes efficient page redirects and loading content as part of overlays and modals. Also we are using the latest UI libraries available to ensure the best possible experience. 
+ 
 
 # Processes for Coordination:
 
  For the purpose of this project, we have setup Pivotal Tracker to contain all the user stories and for tracking our progress. We also meet thrice a week  
- to touchbase and update about the progress. One of the three meetings is a long meeting where we discuss about the current iteration and the other two  
+ to touch base and update about the progress. One of the three meetings is a long meeting where we discuss about the current iteration and the other two  
  meetings are about giving minor updates and clearing if there is any confusion in the requirements.
 
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2491387)

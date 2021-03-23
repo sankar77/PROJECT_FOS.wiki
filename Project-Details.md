@@ -37,9 +37,7 @@ On the homepage of our website, we can also find the user-specific information. 
 
 # Processes for Coordination:
 
- For the purpose of this project, we have setup Pivotal Tracker to contain all the user stories and for tracking our progress. We also meet thrice a week  
- to touch base and update about the progress. One of the three meetings is a long meeting where we discuss about the current iteration and the other two  
- meetings are about giving minor updates and clearing if there is any confusion in the requirements.
+ For the purpose of this project, we have setup Pivotal Tracker to contain all the user stories and for tracking our progress. We also meet thrice a week  to touch base and update about the progress. One of the three meetings is a long meeting where we discuss about the current iteration and the other two meetings are about giving minor updates and clearing if there is any confusion in the requirements.
 
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2491387)
 

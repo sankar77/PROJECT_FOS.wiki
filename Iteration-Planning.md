@@ -4,7 +4,8 @@ Our approximate velocity is __15 points__. We settled on this number based on th
 At this rate, we will finish our current tasks in the week of April 25 - May 3, since we'll have approximately 4 more weeks of work after this current week.
 
 ## Iteration 2
-Action velocity of iteration 1: 15 points
+Actual velocity of iteration 1: 15 points
+
 Since we had already finished most of our stories for the previous iteration, our estimate was correct. Based on the workload we had experienced with that, we believe another 15 points for this upcoming iteration will be possible. Therefore our current velocity is 15 points, and our project velocity is also 15 points.
 
 ## Iteration 3

@@ -29,14 +29,19 @@
 
     1. User should see the navigation bar when they launch the app.
         - There should be 4 tabs in the navigation bar.
-        - The first tab should be the "Home" tab
+        - The first tab should be the "Home" tab.
         - The search button shows up successfully.
         - The search bar shows the correct placeholder.
     2. User should be able to search for a movie or TV show.
-        - Searching for a movie should return a movie or a list of related movies
+        - Searching for a movie should return a movie or a list of related movies.
+        - When clicking on "More Details" on a movie, 4 sections of details should show up: the Summary, Genres, Production Companies, and Providers.
+        - When clicking on "Cast Details", a list of multiple actors should show up.
+        - When clicking on "Crew Members", a list of multiple crew members should show up.
+        - When clicking on "Reviews", a list of reviews should show up.
+        - When clicking on "Related Videos", a list of related videos to the movie should show up.
     3. User should be able to log into the website.
-        - Inputting email and password to login fields should return user to home page
-        - Inputting wrong password should fail user to sign in
+        - Inputting email and password to login fields should return user to home page.
+        - Inputting wrong password should fail user to sign in.
     
 - To invoke these tests, we call npm test in our `./frontend` directory, which runs all of the corresponding acceptance tests in the test suite.
 - Locations of these tests are in [`./frontend/src/App.test.js`](https://github.com/sankar77/PROJECT_FOS/blob/main/frontend/src/App.test.js) and [`./frontend/src/components/MovieCard.test.js`](https://github.com/sankar77/PROJECT_FOS/blob/main/frontend/src/components/MovieCard.test.js)

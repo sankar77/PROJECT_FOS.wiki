@@ -21,3 +21,23 @@
  - We completed the respective user-stories for `/movies`, `/tvshows` and `/nowplaying` API endpoints and so we are passing all the test cases for these test-doubles.
 
 ### Acceptance Tests
+
+- For the purpose of acceptance tests, we created a list of acceptance criteria based on the user stories for our web app that the user should be
+  able to do and see when they launch our app. We created the acceptance tests to test with the acceptance criteria using Jest and
+  Puppeteer.
+- The acceptance criteria and tests that we have created are shown below. The numbered list represents the various acceptance criteria and the nested bulleted list represents the acceptance tests we created for each acceptance criteria. 
+
+    1. User should see the navigation bar when they launch the app.
+        - There should be 4 tabs in the navigation bar.
+        - The first tab should be the "Home" tab
+        - The search button shows up successfully.
+        - The search bar shows the correct placeholder.
+    2. User should be able to search for a movie or TV show.
+        - Searching for a movie should return a movie or a list of related movies
+    3. User should be able to log into the website.
+        - Inputting email and password to login fields should return user to home page
+        - Inputting wrong password should fail user to sign in
+    
+- To invoke these tests, we call npm test in our `./frontend` directory, which runs all of the corresponding acceptance tests in the test suite.
+- Locations of these tests are in `./frontend/src/App.test.js` and `./frontend/src/components/MovieCard.test.js` 
+- We have finished the respective user stories for our search, login, and homepage functionality for a non-registered user and so we are passing all 12 acceptance tests for the listed acceptance criteria. 

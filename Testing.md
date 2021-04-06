@@ -39,5 +39,5 @@
         - Inputting wrong password should fail user to sign in
     
 - To invoke these tests, we call npm test in our `./frontend` directory, which runs all of the corresponding acceptance tests in the test suite.
-- Locations of these tests are in `./frontend/src/App.test.js` and `./frontend/src/components/MovieCard.test.js` 
+- Locations of these tests are in [`./frontend/src/App.test.js`](https://github.com/sankar77/PROJECT_FOS/blob/main/frontend/src/App.test.js) and [`./frontend/src/components/MovieCard.test.js`](https://github.com/sankar77/PROJECT_FOS/blob/main/frontend/src/components/MovieCard.test.js)
 - We have finished the respective user stories for our search, login, and homepage functionality for a non-registered user and so we are passing all 12 acceptance tests for the listed acceptance criteria. 

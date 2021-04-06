@@ -21,7 +21,7 @@
     * `Unit-tests[without mock objects]`: 4 out of 4 completed.   ![Progress](https://progress-bar.dev/100/)
     * `Integration-tests[without mock objects]`: 1 out of 1 completed.  ![Progress](https://progress-bar.dev/100/)
     * `Test-Doubles[using mock-objects]`: 11 out of 11 completed.    ![Progress](https://progress-bar.dev/100/)
-    * `Acceptance tests`: 4 out of 6 completed.    ![Progress](https://progress-bar.dev/67/)
+    * `Acceptance tests`: 12 out of 12 completed.    ![Progress](https://progress-bar.dev/100/)
 
 _Note: The number of user stories and tests are subject to change while we progress with our project._
 

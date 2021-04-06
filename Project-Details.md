@@ -12,23 +12,29 @@ On the homepage of our website, we can also find the user-specific information. 
 
 # Tech Stack:
  
- **Project Planning:** `Pivotal Tracker` <br>
- **Frontend:** `ReactJS, React-Bootstrap, Material-UI` <br>
- **Languages:** `JavaScript, Python` <br>
- **Database:** `Cloud Firestore` <br>
- **CI/CD:** `AWS Amplify` <br>
- **Testing:** `Jest` <br>
- **API:** `TMDB and IMDB` <br>
- **Messaging:** `RabbitMQ`
+  - **Project Planning:** `Pivotal Tracker` <br>
+  - **Frontend:** `ReactJS`, `React-Bootstrap`, and `Material-UI` <br>
+  - **Backend:** `NodeJS`, `ExpressJS`, `Python` and `Cloud Firestore` <br> 
+  - **Database:** `Cloud Firestore` <br>
+  - **CI/CD:** `AWS Amplify`, `Heroku`, and `Github-Actions`  <br>
+  - **Testing:** `Jest` <br>
+  - **API:** `TMDB and IMDB` <br>
+  - **Messaging:** `RabbitMQ`
 
 # Deploying the system:
 
- Our project is deployed on AWS Amplify, a Git based workflow. AWS Amplify consists of five phases: <br>
+  - Our frontend part is deployed on `AWS Amplify` for the frontend, a Git based workflow. AWS Amplify consists of five phases: <br>
  **`Provision`**: Used to connect to the codebase(Github) <br>
  **`Build`**: Used to build the project according to the build settings <br>
  **`Test`**: Used for running the test cases available <br>
  **`Deploy`**: Used for deploying the project to a publicly accessible URL <br>
  **`Verify`**: Used for verifying if the webpage is rendered properly across different form factors(IPad, Phone, Laptop) <br>
+
+  - For the backend part, we deployed our backend server(API-endpoints) on `Heroku` by connecting the codebase's `main` branch to the Heroku app directly. 
+
+ - For CI and testing, we have used `Github-Actions` by creating 2 separate workflows for frontend and backend.
+
+
 
 # Design Decisions:
    

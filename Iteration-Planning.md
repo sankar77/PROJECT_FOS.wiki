@@ -8,4 +8,7 @@ Actual velocity of iteration 1: 15 points
 
 Since we had already finished most of our stories for the previous iteration, our estimate was correct. Based on the workload we had experienced with that, we believe another 15 points for this upcoming iteration will be possible. Therefore our current velocity is 15 points, and our project velocity is also 15 points.
 
+Current velocity: 15 points
+Projected velocity: 15 points
+
 ## Iteration 3

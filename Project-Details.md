@@ -17,7 +17,7 @@ On the homepage of our website, we can also find the user-specific information. 
   - **Backend:** `NodeJS`, `ExpressJS`, `Python` and `Cloud Firestore` <br> 
   - **Database:** `Cloud Firestore` <br>
   - **CI/CD:** `AWS Amplify`, `Heroku`, and `Github-Actions`  <br>
-  - **Testing:** `Jest` <br>
+  - **Testing:** `Jest`, `Puppeteer` <br>
   - **API:** `TMDB and IMDB` <br>
   - **Messaging:** `RabbitMQ`
 

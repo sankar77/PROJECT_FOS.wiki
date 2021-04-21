@@ -26,3 +26,22 @@ We actually went over the total number of points we finished this iteration. We 
 
 For our current progress, we added more details per movie and tv show. Now a user can view cast details, crew member details, reviews, and related videos for a movie or tv show. We also refactored our codebase, so we now have a data collector that stores information to our database and a data analyzer that conducts sentiment analysis on reviews. We also wrote tests for what we've completed so far, so we are fully finished with the functionalities for non-registered users. For our next steps, we're going to be working on incorporating messaging and performance monitoring, and also working on user stories related to registered users.
 
+## Iteration 4
+Actual velocity of iteration 3: 14 points
+
+Current velocity: 14 points
+
+Projected velocity: 0 points
+
+We finished up the rest of the user stories that we had leftover this iteration. With the completed user stories, we've officially finished the user stories that we were planning on completing. The user stories that we have left now are meant to be reach/optional user stories, so we'll be looking into adding those at a later date if we decide they are worthwhile to add. For our plans for this iteration, we're going to be focusing on refining our application overall and making sure everything is set.
+
+For our current progress, we finished up adding performance monitoring and message queues. With that, we've finished the requirements we had for this assignment. For future plans, we'll be focusing on refining our product and possibly incorporating registered user stories, but for now we're going to be focusing on what we have done so far.
+
+## Iteration 5
+Actual velocity of iteration 3: 0 points
+
+Current velocity: 0 points
+
+Projected velocity: 0 points
+
+Since we finished up all our user stories two iterations ago, we focused on refining the application we've made so far. We've been improving UI and fixing bugs, as well as finalizing deployment. For future plans, we'll be continuing with bug fixes and refinement, and going to start working on our presentation this week.

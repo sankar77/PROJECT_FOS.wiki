@@ -31,7 +31,7 @@
 * **Product Environment**
   * Package files - [backend](https://github.com/sankar77/PROJECT_FOS/blob/main/backend/package.json), [data-collector](https://github.com/sankar77/PROJECT_FOS/blob/main/collector/package.json), [frontend](https://github.com/sankar77/PROJECT_FOS/blob/main/frontend/package.json)
   * Heroku buildpacks, add-ons added and environment setup - `sub-directory`, `node.js`, `aws-cli`, `heroku-scheduler`, `new-relic`
-  * Application Internal Endpoints Examples - [backend](https://movies-tmdb-api.herokuapp.com/tvshows/1402), [data-collector]()
+  * Application Internal Endpoints Examples - [backend](https://movies-tmdb-api.herokuapp.com/tvshows/1402), [data-collector](https://movies-collector.herokuapp.com/)
   * Application Frontend Deployment URL - [frontend](https://main.d8jk9hp5txm1j.amplifyapp.com/)
 
 * **Integration Tests**
@@ -61,4 +61,4 @@
 * **Continuous Delivery**
   * [backend endpoint example](https://movies-tmdb-api.herokuapp.com/tvshows/1402) using `Heroku`
   * [frontend](https://main.d8jk9hp5txm1j.amplifyapp.com/) using `AWS Amplify`
-  * [data-collector endpoint example]() using `Heroku`
+  * [data-collector endpoint example](https://movies-collector.herokuapp.com/) using `Heroku`
